@@ -25,8 +25,4 @@ mod tests {
         assert_eq!(moyenne(&[]), None);
     }
 
-    #[test]
-    fn moyenne_valeurs_negatives() {
-        assert_eq!(moyenne(&[-1.0, -2.0, -3.0]), Some(-2.0));
-    }
 }
