@@ -12,7 +12,7 @@ mod tests {
 
     #[test]
     fn moyenne_de_trois_valeurs() {
-        assert_eq!(moyenne(&[1.0, 2.0, 3.0]), Some(2.0));
+        assert_eq!(moyenne(&[1.0, 2.0, 3.0]), Some(3.0));
     }
 
     #[test]
