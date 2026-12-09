@@ -5,6 +5,7 @@ pub fn moyenne(valeurs: &[f64]) -> Option<f64> {
     let somme: f64 = valeurs.iter().sum();
     Some(somme / valeurs.len() as f64)
 }
+//test faux
 
 #[cfg(test)]
 mod tests {
